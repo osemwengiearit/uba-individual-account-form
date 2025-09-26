@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UBA Individual Account Opening Form</title>
+  </head>
+  <body>
+    <header>
+      <a href="https://www.ubagroup.com" aria-label="UBA Home"></a>
+      <img
+        src="image/logo.png"
+        alt="UBA - United Bank for Africa logo"
+        width="150"
+        height="auto"
+      />
+      <h1 id="form-title">Individual Account Opening Form</h1>
+    </header>
+    <main>
+      <form aria-labelledby="form-title" role="form" method="post">
+        <!-- Business Office Details -->
+        <section aria-labelledby="business-office">
+          <h2 id="business-office">Business Office Details</h2>
+          <label for="acccount-number">Account Number</label>
+          <input
+            type="text"
+            id="acccount-number"
+            name="acccount-number"
+            aria-required="true"
+            minlength="11"
+          />
+
+          <label for="bvn">BVN / USSD Form No</label>
+          <input
+            type="digit"
+            id="bvn"
+            name="bvn"
+            aria-required="true"
+            minlength="11"
+          />
+        </section>
+        <hr />
+
+        <!-- Categories of Account -->
+        <section aria-labelledby="category">
+          <h2 id="category">Category of Account<em>(please tick appropraitely)</em></h2>
+
+          <label
+            ><input
+              type="checkbox"
+              name="acccount-category"
+              value="individual"
+            />Individual Account</label
+          >
+          <label
+            ><input
+              type="checkbox"
+              name="acccount-category"
+              value="joint"
+            />Joint Account</label
+          >
+          <label
+            ><input
+              type="checkbox"
+              name="acccount-category"
+              value="other"
+            />Other Types______________</label
+          >
+
+          <h2 id="account-types">
+            Account(s) Type Required <em>(please tick appropraitely)</em>
+          </h2>
+          <label
+            ><input
+              type="checkbox"
+              name="acccount-category"
+              value="current"
+            />Current Account</label
+          >
+          <label
+            ><input
+              type="checkbox"
+              name="acccount-category"
+              value="saving"
+            />Savings Account</label
+          >
+          <label
+            ><input
+              type="checkbox"
+              name="acccount-category"
+              value="kiddies"
+            />Kiddies Account</label
+          >
+          <label
+            ><input
+              type="checkbox"
+              name="acccount-category"
+              value="teens"
+            />Teens Account</label
+          >
+          <label
+            ><input type="checkbox" name="acccount-category" value="home" />Home
+            Account</label
+          >
+          <label
+            ><input
+              type="checkbox"
+              name="acccount-category"
+              value="next-gen"
+            />NextGen Account</label
+          >
+          <label
+            ><input
+              type="checkbox"
+              name="acccount-category"
+              value="bumper"
+            />Bumper Account</label
+          >
+          <label
+            ><input
+              type="checkbox"
+              name="acccount-category"
+              value="target"
+            />Target Account</label
+          >
+
+          <div class="currency">
+            <label
+              ><input type="checkbox" name="currency" value="ngr" />NGR</label
+            >
+            <label
+              ><input type="checkbox" name="currency value="usd" />USD</label
+            >
+            <label
+              ><input type="checkbox" name="currency" value="eur" />EUR</label
+            >
+            <label
+              ><input type="checkbox" name="currency" value="gbp" />GBP</label
+            >
+            <label
+              ><input type="checkbox" name="currency" value="cfa" />CFA</label
+            >
+          </div>
+        </section>
+        <hr />
+        <!-- Personal Information -->
+
+        <section aria-labelledby="personal-info">
+          <h2 id="personal-info">
+            Personal Information(Please complete in BLOCK LETTERS and em tick ✔️
+            where neccessay)
+          </h2>
+          <legend></legend>
+          <label for="title">Title</label>
+          <input type="text" id="title" name="title" aria-required="true" />
+
+          <label for="surname">Surname</label>
+          <input type="text" id="surname" name="surname" aria-required="true" />
+
+          <label for="first-name">First Name</label>
+          <input
+            type="text"
+            id="first-name"
+            name="first-name"
+            aria-required="true"
+          />
+
+          <label for="middle-name">Middle Name</label>
+          <input
+            type="text"
+            id="middle-name"
+            name="middle-name"
+            aria-required="true"
+          />
+
+          <div class="dob">
+            <label for="dob">Date of Birth</label>
+            <input type="date" value="date" name="date">
+          </div>
+
+        <div class="gender">
+          <label><input type="checkbox" name="gender" value="gender">Male</label>
+          <label><input type="checkbox" name="gender" value="gender">Female</label>
+        </div>
+
+        <div class="marital-status" role="group">
+          <label for="spouse-name">Spouse's Name:______________________________<em>(if married)</em></label>
+          <label for="mother-name">Mother's Maiden Name:_____________________________</label>
+          <label for="state">State of Origin:_______________________________________</label>
+          <label for="lga">Local Government Area:_______________________________<em>(for the hometown)</em></label>
+          <label for="country">Country of Birth:_______________________________<em>(if married)</em></label>
+          <label for="religion">Religion: ________________________</label>
+          <label for="national">Nationality: <em>(for non Nigerian)</em>________________________</label>
+        </div>
+
+        <div class="tax-id">
+          <label for="tax-id">Tax Identification Number: <em>(if available)</em></label>
+          <input type="text" name="tax-id" id="tax-id" aria-required="true" minlength="11">
+          <label for="tax-id">Resident's Permit Issuance No.</label>
+          <input type="text" name="tax-id" id="tax-id" aria-required="true" minlength="11">
+          <label for="tax-id">Issue Date</label>
+          <input type="text" name="tax-id" id="tax-id" aria-required="true" minlength="11">
+          <label for="tax-id">Expiry Date.</label>
+          <input type="text" name="tax-id" id="tax-id" aria-required="true" minlength="11">
+          <label for="tax-id">Purpose of Account:_______________________________</label>
+        </div>
+        </section><hr>
+
+        <section aria-labelledby="contact-info">
+          <label>Email:_________________________________________________________</label>
+        </section>
+        </section>
+      </form>
+    </main>
+    <footer>
+      <p>&copy; <span id="year"></span> United Bank for Africa. All rights reserved.</p>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
